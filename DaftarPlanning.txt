@@ -2,3 +2,4 @@
 -pengenalan git
 -pengenalan github
 -evaluasi
+-uas
