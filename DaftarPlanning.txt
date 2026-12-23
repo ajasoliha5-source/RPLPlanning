@@ -1,5 +1,4 @@
 -Pengenalan ui/ux
 -pengenalan git
 -pengenalan github
--evaluasi
 -uas
